@@ -10,6 +10,11 @@ app.use(cors({
 }));
 
 {/*write code to define routes*/}
+
+app.get("/", (req, res) => {
+  res.send("Welcome to the Quote Generator API");
+}); 
+
 app.get("/quote", (req, res) => {
   const quote = getRandomQuote();
   res.json({ quote });
