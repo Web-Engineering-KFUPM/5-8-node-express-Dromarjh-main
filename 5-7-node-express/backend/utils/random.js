@@ -1,3 +1,6 @@
+
 export function getRandomInt(max) {
-  return {/*write code to here*/}
+  const n = Math.floor(max);
+  if (!Number.isFinite(n) || n <= 0) return 0;
+  return Math.floor(Math.random() * n);
 }
